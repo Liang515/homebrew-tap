@@ -1,6 +1,6 @@
 cask "argus" do
-  version "0.1.55"
-  sha256 "2236c1bf90417ded6339084fdee97d9420c4a9277c11976fcf6d3352b5660d17"
+  version "0.1.56"
+  sha256 "0eaaf7f2d697ca75057dc4ec349361e595a09fa0c5e7f44a6742c3655901c197"
 
   url "https://github.com/Liang515/argus/releases/download/v#{version}/Argus_#{version}_universal.dmg"
   name "Argus"
